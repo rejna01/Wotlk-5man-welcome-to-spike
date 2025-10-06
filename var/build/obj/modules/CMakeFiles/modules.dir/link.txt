@@ -1,0 +1,2 @@
+/usr/bin/ar qc libmodules.a CMakeFiles/modules.dir/gen_scriptloader/static/ModulesLoader.cpp.o "CMakeFiles/modules.dir/mod-qol/src/qol_loader.cpp.o" "CMakeFiles/modules.dir/mod-qol/src/qol_rates.cpp.o"
+/usr/bin/ranlib libmodules.a

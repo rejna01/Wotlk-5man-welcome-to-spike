@@ -1,0 +1,5 @@
+WaypointMovementGenerator::LoadPath: creature Defias Thug (GUID Full: 0xf130000026000ea3 Type: Creature Entry: 38  Low: 3747) doesn't have waypoint path id: 0
+WaypointMovementGenerator::LoadPath: creature Defias Thug (GUID Full: 0xf130000026000ea3 Type: Creature Entry: 38  Low: 3747) doesn't have waypoint path id: 0
+WaypointMovementGenerator::LoadPath: creature Defias Thug (GUID Full: 0xf130000026000e6c Type: Creature Entry: 38  Low: 3692) doesn't have waypoint path id: 0
+WaypointMovementGenerator::LoadPath: creature Eye of Dar'Khan (GUID Full: 0xf130003fc00015ac Type: Creature Entry: 16320  Low: 5548) doesn't have waypoint path id: 0
+Creature GUID Full: 0xf130006961005d5d Type: Creature Entry: 26977  Low: 23901 have UNIT_NPC_FLAG_VENDOR but have empty trading item list.

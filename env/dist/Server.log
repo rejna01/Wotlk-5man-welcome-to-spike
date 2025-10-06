@@ -1,0 +1,58 @@
+AzerothCore rev. 738ab902a107 2025-09-15 15:52:42 +0000 (master branch) (Unix, Release, Static) (worldserver-daemon)
+<Ctrl-C> to stop.
+
+   █████╗ ███████╗███████╗██████╗  ██████╗ ████████╗██╗  ██╗
+  ██╔══██╗╚══███╔╝██╔════╝██╔══██╗██╔═══██╗╚══██╔══╝██║  ██║
+  ███████║  ███╔╝ █████╗  ██████╔╝██║   ██║   ██║   ███████║
+  ██╔══██║ ███╔╝  ██╔══╝  ██╔══██╗██║   ██║   ██║   ██╔══██║
+  ██║  ██║███████╗███████╗██║  ██║╚██████╔╝   ██║   ██║  ██║
+  ╚═╝  ╚═╝╚══════╝╚══════╝╚═╝  ╚═╝ ╚═════╝    ╚═╝   ╚═╝  ╚═╝
+                                 ██████╗ ██████╗ ██████╗ ███████╗
+                                ██╔════╝██╔═══██╗██╔══██╗██╔════╝
+                                ██║     ██║   ██║██████╔╝█████╗
+                                ██║     ██║   ██║██╔══██╗██╔══╝
+                                ╚██████╗╚██████╔╝██║  ██║███████╗
+                                 ╚═════╝ ╚═════╝ ╚═╝  ╚═╝╚══════╝
+
+     AzerothCore 3.3.5a  -  www.azerothcore.org
+
+> Using configuration file       /root/azerothcore-wotlk/env/dist/etc/worldserver.conf
+> Using SSL version:             OpenSSL 3.0.13 30 Jan 2024 (library: OpenSSL 3.0.13 30 Jan 2024)
+> Using Boost version:           1.83.0
+ 
+Process priority class set to -15
+ 
+Loading Modules Configuration...
+ 
+Using modules configuration:
+> mod_qol.conf.dist
+ 
+Initializing Scripts...
+> Loading C++ scripts
+ 
+Opening DatabasePool 'acore_auth'. Asynchronous connections: 1, synchronous connections: 1.
+DatabasePool 'acore_auth' opened successfully. 2 total connections running.
+ 
+Opening DatabasePool 'acore_characters'. Asynchronous connections: 1, synchronous connections: 1.
+DatabasePool 'acore_characters' opened successfully. 2 total connections running.
+ 
+Opening DatabasePool 'acore_world'. Asynchronous connections: 1, synchronous connections: 1.
+DatabasePool 'acore_world' opened successfully. 2 total connections running.
+ 
+Updating Auth database...
+>> Auth database is up-to-date! Containing 8 new and 1 archived updates.
+ 
+Updating Character database...
+>> Character database is up-to-date! Containing 12 new and 3 archived updates.
+ 
+Updating World database...
+>> World database is up-to-date! Containing 1251 new and 584 archived updates.
+ 
+Loading World Information...
+> RealmID:              1
+> Version DB world:     ACDB 335.14-dev
+Client cache version set to: 14
+Will clear `logs` table of entries older than 1209600 seconds every 10 minutes.
+Using DataDir ./
+WORLD: VMap support included. LineOfSight:true, getHeight:true, indoorCheck:true PetLOS:true
+Failed to find map files for starting areas

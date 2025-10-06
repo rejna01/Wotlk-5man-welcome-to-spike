@@ -1,0 +1,39 @@
+AzerothCore rev. 738ab902a107 2025-09-15 15:52:42 +0000 (master branch) (Unix, Release, Static) (authserver)
+<Ctrl-C> to stop.
+
+   █████╗ ███████╗███████╗██████╗  ██████╗ ████████╗██╗  ██╗
+  ██╔══██╗╚══███╔╝██╔════╝██╔══██╗██╔═══██╗╚══██╔══╝██║  ██║
+  ███████║  ███╔╝ █████╗  ██████╔╝██║   ██║   ██║   ███████║
+  ██╔══██║ ███╔╝  ██╔══╝  ██╔══██╗██║   ██║   ██║   ██╔══██║
+  ██║  ██║███████╗███████╗██║  ██║╚██████╔╝   ██║   ██║  ██║
+  ╚═╝  ╚═╝╚══════╝╚══════╝╚═╝  ╚═╝ ╚═════╝    ╚═╝   ╚═╝  ╚═╝
+                                 ██████╗ ██████╗ ██████╗ ███████╗
+                                ██╔════╝██╔═══██╗██╔══██╗██╔════╝
+                                ██║     ██║   ██║██████╔╝█████╗
+                                ██║     ██║   ██║██╔══██╗██╔══╝
+                                ╚██████╗╚██████╔╝██║  ██║███████╗
+                                 ╚═════╝ ╚═════╝ ╚═╝  ╚═╝╚══════╝
+
+     AzerothCore 3.3.5a  -  www.azerothcore.org
+
+> Using configuration file       /root/azerothcore-wotlk/env/dist/etc/authserver.conf
+> Using SSL version:             OpenSSL 3.0.13 30 Jan 2024 (library: OpenSSL 3.0.13 30 Jan 2024)
+> Using Boost version:           1.83.0
+ 
+Opening DatabasePool 'acore_auth'. Asynchronous connections: 1, synchronous connections: 1.
+MySQL client library: 8.0.43
+MySQL server ver: 8.0.43 
+Connected to MySQL database at 127.0.0.1
+MySQL client library: 8.0.43
+MySQL server ver: 8.0.43 
+Connected to MySQL database at 127.0.0.1
+DatabasePool 'acore_auth' opened successfully. 2 total connections running.
+ 
+Updating Auth database...
+>> Auth database is up-to-date! Containing 8 new and 1 archived updates.
+ 
+Started auth database connection pool.
+Loading IP Location Database...
+ 
+Added realm "dorund_je_kokot" at 167.235.57.111:8085.
+'193.179.61.226:25273' [AuthChallenge] account VOJTULA tried to login with invalid password!

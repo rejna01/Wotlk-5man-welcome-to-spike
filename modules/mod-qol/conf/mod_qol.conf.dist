@@ -1,0 +1,7 @@
+#
+# Quality of Life Module Config
+#
+
+QOL.Enable = 1
+QOL.DefaultXpRate = 1
+QOL.DefaultDropRate = 1

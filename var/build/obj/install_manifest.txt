@@ -1,0 +1,5 @@
+/root/azerothcore-wotlk/env/dist/etc/authserver.conf.dist
+/root/azerothcore-wotlk/env/dist/bin/authserver
+/root/azerothcore-wotlk/env/dist/etc/worldserver.conf.dist
+/root/azerothcore-wotlk/env/dist/bin/worldserver
+/root/azerothcore-wotlk/env/dist/etc/modules/mod_qol.conf.dist
